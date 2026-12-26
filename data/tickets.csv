@@ -1,0 +1,5 @@
+id,date,customer,subject,body,status,priority
+1,2026-12-01,Sam Example,Cannot log in,"I reset my password, but it still fails",open,high
+2,2026-12-02,Jane Doe,Payment issue,"My payment did not go through",open,medium
+3,2026-12-03,John Smith,Account locked,"I cannot access my account",open,high
+4,2026-12-04,Alice Johnson,Bug report,"The app crashes when I try to upload a file",open,medium
