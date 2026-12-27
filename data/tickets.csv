@@ -3,3 +3,8 @@ id,date,customer,subject,body,status,priority
 2,2026-12-02,Jane Doe,Payment issue,"My payment did not go through",open,medium
 3,2026-12-03,John Smith,Account locked,"I cannot access my account",open,high
 4,2026-12-04,Alice Johnson,Bug report,"The app crashes when I try to upload a file",open,medium
+5,2026-12-05,Bob Brown,Feature request,"I would like a dark mode option",closed,low
+6,2026-12-06,Charlie Davis,Login issue,"I am unable to log in with my credentials",closed,high
+7,2026-12-07,Diana Evans,Password reset,"I cannot reset my password",open,high
+8,2026-12-08,Edward Green,Subscription issue,"I was charged twice for my subscription",closed,medium
+9,2026-12-09,Fiona Harris,Billing question,"I have a question about my latest invoice",open,medium
