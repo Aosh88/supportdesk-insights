@@ -8,3 +8,5 @@ id,date,customer,subject,body,status,priority
 7,2026-12-07,Diana Evans,Password reset,"I cannot reset my password",open,high
 8,2026-12-08,Edward Green,Subscription issue,"I was charged twice for my subscription",closed,medium
 9,2026-12-09,Fiona Harris,Billing question,"I have a question about my latest invoice",open,medium
+10,2026-12-10,Gina Hall,Opening hours,"hi, are you open sundays, also do i need to book??",,low
+11,2026-12-11,Harry Irwin,Website error,"Page wont load, tried twice",Open,high 

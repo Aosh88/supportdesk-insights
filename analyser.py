@@ -4,12 +4,19 @@ with open("data/tickets.csv") as f:
     reader = csv.DictReader(f)
     count = 0
     closecount = 0
+    othercount = 0
     for row in reader:
         
         if row["status"] == "open":
             count += 1
-        if row["status"] == "closed":
+        elif row["status"] == "closed":
             closecount += 1
-    print(count)
-    print(closecount)
+        else:
+            othercount += 1
+
+
+    
+    print("open Tickets:",count)
+    print("closed Tickets:",closecount)
+    print("other Tickets:",othercount) 
         
