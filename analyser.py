@@ -7,9 +7,9 @@ with open("data/tickets.csv") as f:
     othercount = 0
     for row in reader:
         
-        if row["status"] == "open":
+        if  row["status"].lower()== "open":
             count += 1
-        elif row["status"] == "closed":
+        elif row["status"].lower() == "closed":
             closecount += 1
         else:
             othercount += 1
